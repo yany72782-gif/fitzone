@@ -2,7 +2,7 @@
 
 Individual project for CSS 2001 · Fundamentals of Web Technologies.
 
-**Live site:** https://USERNAME.github.io/REPOSITORY/  ← replace with your GitHub Pages link
+**Live site:** https://akberen.github.io/REPOSITORY/  ← replace with your GitHub Pages link
 
 ## Midterm 2 features
 
