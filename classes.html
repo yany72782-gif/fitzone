@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classes · FitZone</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/classes.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">FitZone</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="classes.html">Classes</a>
+      <a href="signup.html">Sign up</a>
+    </nav>
+    <button class="theme-btn" type="button">Dark</button>
+    <button class="burger" type="button">☰</button>
+  </header>
+
+  <main class="section">
+    <h1>Our classes</h1>
+
+    <div class="filters">
+      <button type="button" class="filter-btn active" data-category="all">All</button>
+      <button type="button" class="filter-btn" data-category="cardio">Cardio</button>
+      <button type="button" class="filter-btn" data-category="strength">Strength</button>
+      <button type="button" class="filter-btn" data-category="relax">Relax</button>
+    </div>
+
+    <div class="cards" id="cards"></div>
+    <p class="empty hidden" id="empty">No classes found.</p>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 FitZone · Almaty</p>
+  </footer>
+</body>
+</html>

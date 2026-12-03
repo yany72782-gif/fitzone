@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up · FitZone</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/signup.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">FitZone</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="classes.html">Classes</a>
+      <a href="signup.html">Sign up</a>
+    </nav>
+    <button class="theme-btn" type="button">Dark</button>
+    <button class="burger" type="button">☰</button>
+  </header>
+
+  <main class="section">
+    <h1>Sign up for a free class</h1>
+
+    <form id="signup-form" class="form" novalidate>
+      <label for="name">Name</label>
+      <input type="text" id="name">
+      <p class="error" id="name-error"></p>
+
+      <label for="email">Email</label>
+      <input type="email" id="email">
+      <p class="error" id="email-error"></p>
+
+      <label for="age">Age</label>
+      <input type="number" id="age">
+      <p class="error" id="age-error"></p>
+
+      <button type="submit" class="btn">Send</button>
+      <p class="success hidden" id="success"></p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 FitZone · Almaty</p>
+  </footer>
+</body>
+</html>
